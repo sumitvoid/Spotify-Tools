@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+cookies/
+cookies.txt
+results/
+dead/
+failed/
